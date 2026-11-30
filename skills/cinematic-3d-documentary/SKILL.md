@@ -14,6 +14,11 @@ description: >-
 - Check the script too. Pull the most visual facts from primary records (quotes, objects, odd numbers) and build shots around them.
 
 ## 2. Look
+- **Avoid the "AI-made" look.** Owners reject it at once. Its signs: egg-head mannequins, endless crowds of identical figures, tunnels of floating UI cards, a pen signing a fake contract, glowing Bebas Neue, heavy bloom. They are stock-3D metaphors with nothing real in them.
+- Build on real material, as newsroom investigations do (Bloomberg Originals, NYT Visual Investigations): licensed photos of the actual places (Wikimedia Commons CC BY/BY-SA, credited on screen and in a credits CSV), the real record pages, and precise data graphics instead of metaphors. Examples: one dot per 1,000 people; masked rows with the fields the filing lists, counting to the exact figure.
+- Editorial type: a serif plus a mono (IBM Plex Serif and Mono), small tracked mono datelines and citations, a left grid at 120 px. Reveal quotes word by word from the narration timestamps. No glow.
+- Grade photos into one look: desaturate, keep the accent hue, soft shoulder, cool shadows. Add a dark scrim behind text. Slow, eased moves of 10-15 %, via PIL affine on a 2880 px copy so motion stays smooth.
+- Keep 3D only where it adds something real, such as macro shots of the actual court page.
 - One colour language with meaning, for example: cold blue-grey world, warm lamp for evidence, one accent colour for the lie. Use the accent nowhere else.
 - Anonymous mannequins, never a likeness of a real person. Label recreations and illustrations on screen. Use real record pages, cite the paragraph, and say when a highlight is added.
 - Keep allegation, finding and attributed quote separate in on-screen text.
@@ -30,6 +35,7 @@ description: >-
 - Plain emissive rectangles (windows) read as blank paper. Use blinds or muntins in a dim, saturated colour.
 - White 3D text over white objects is unreadable. Use the accent, with emission of 0.5 or less because AgX bleaches strong emission.
 - Overlays: text on the subject, text past the right edge (measure it with PIL), pale citations on cream paper (use dark ink without a shadow).
+- On a curved page, the highlighter mesh must follow the page surface (per-vertex z), or part of it slides under the paper and leaves a dark band. Frame the move so the highlighted phrase stays fully in shot.
 - Highlighter must multiply (Transparent BSDF), not cover the text.
 - Clothing: cloth-simulate a garment on a hanger. A skinned figure looks like a puppet.
 - A grid in a contact sheet may only be grain resampling. Check one frame at 100% before chasing it.
