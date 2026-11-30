@@ -23,6 +23,14 @@ description: >-
 - Anonymous mannequins, never a likeness of a real person. Label recreations and illustrations on screen. Use real record pages, cite the paragraph, and say when a highlight is added.
 - Keep allegation, finding and attributed quote separate in on-screen text.
 
+## 2b. Hook (cold open) for retention
+- Don't start with a scene-setting dateline. In the first 10 s give the stakes plus the paradox, e.g. "the biggest bank paid $175M for 4M customers… the bank checked… they were invented in days".
+- Then the single best moment from the record (a quote), word-synced.
+- Then 3-4 rapid teasers of later beats, each on a fresh cut every 2-4 s. Each is a stand-alone curiosity gap ("a professor she called her genius", "a list bought for 2.3 cents a name"). This opens loops the viewer must stay to close.
+- State the outcome (verdict, sentence) to make the stakes real, then the title, then go straight into chapter one. Keep it to about 60-90 s.
+- Reuse existing narration takes where the words fit, and record only the new lines, to save credits. Derive every cut from the alignment timestamps (a `plan` step that writes cut and cue times to JSON).
+- Text over photos: add a local dark band behind each text block, not only a side scrim. Secondary lines on a grey photo need the main ink colour, not grey.
+
 ## 3. Pipeline
 1. Narration per beat with character timestamps. Derive every cut and text cue from them.
 2. `pip install bpy` in a Python 3.11 venv (blender.org wheel on PyPI). Cycles + OptiX, AgX, 24 fps, 1600x900 at 40 samples or less with denoise, upscaled to 1080p. About 2-5 s a frame on an RTX 4060 Laptop.
