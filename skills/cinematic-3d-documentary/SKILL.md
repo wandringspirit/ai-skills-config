@@ -31,6 +31,15 @@ description: >-
 - Reuse existing narration takes where the words fit, and record only the new lines, to save credits. Derive every cut from the alignment timestamps (a `plan` step that writes cut and cue times to JSON).
 - Text over photos: add a local dark band behind each text block, not only a side scrim. Secondary lines on a grey photo need the main ink colour, not grey.
 
+## 2c. Main body (after the hook)
+- Structure it as parts with short chapter cards ("PART TWO / Five days in August", about 2.6 s, a music dip and a low boom). Each card is a fresh start that resets attention.
+- Change the picture every 3-8 s. A long beat stays alive through staged reveals inside one shot (cue every line, number or bar from the narration timestamps).
+- Recurring devices help viewers keep track: a day strip (SUN 1 … SUN 8) for a week-long sequence, the same dot scale (1 dot = 1,000 or 100 people) for every count, and bars on one shared scale.
+- Record pages can be 2D instead of Blender, which is much faster. Render the PDF page with pymupdf at 4x and find the phrase boxes with `page.search_for`. Then grade text to dark ink on warm paper, apply an affine push-in with about 1° tilt, wipe in a multiply highlighter per line box, and blur by distance from the highlighted line for shallow focus, plus a lamp falloff. Frame the move so every highlight stays in shot (check stills).
+- Before putting any quote on screen, check its exact wording in the filing. Narration often paraphrases. Show the record's spelling and brackets ("Ur gonna need to block off ur day.", "[P]e[r]fect."), mark a cut with "…", and label paraphrases and reconstructions (an invoice, a website) as such.
+- Reuse existing narration takes. A 65 s music bed can be looped from shifting offsets with 4 s crossfades, dipped at chapter cards and faded at the end.
+- Join hook and body with an ffmpeg concat filter (re-encode), not stream copy.
+
 ## 3. Pipeline
 1. Narration per beat with character timestamps. Derive every cut and text cue from them.
 2. `pip install bpy` in a Python 3.11 venv (blender.org wheel on PyPI). Cycles + OptiX, AgX, 24 fps, 1600x900 at 40 samples or less with denoise, upscaled to 1080p. About 2-5 s a frame on an RTX 4060 Laptop.
