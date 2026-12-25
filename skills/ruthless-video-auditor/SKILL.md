@@ -89,6 +89,9 @@ Reference implementation: `C:\Projects\money-investigations\tools\audit\audit_vi
 - **Count photo uses across the whole film, from the shot list.** Limit: 3 shots per photo, and pictures a viewer takes for the same one count together. Looking scene by scene misses this. An exception needs a written reason.
 - **Check that each picture shows what the words name.** "Car loans" over an office tower is a finding.
 - **A clean script is not a clean round.** Rounds 3 and 4 had zero scripted findings and still had things to fix by eye.
+- **Type must not lie on readable lettering in a photo.** Code, contracts, labels and signs pass a contrast check and still make the words hard to read. Look at the last frame of every shot with type; move the crop, add a band behind the words or change the photo.
+- **Never show one photo as a panel and as the background behind it.** Check this again after every picture swap: a fix can bring in a new fault.
+- **If a number moves and its input did not, find out why.** Word error rate went from 1.3 % to 2.8 % on an identical soundtrack: the transcriber had invented a sentence over silence. Compare audio checksums and measure the voice track before you blame the film. Write it down and keep it counted.
 - **Check pictures before the slow encode.** Join the finished parts without re-encoding and run the motion check on that copy.
 
 ## Claude Execution SOP
