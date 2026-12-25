@@ -77,6 +77,20 @@ Reference implementation: `C:\Projects\money-investigations\tools\audit\audit_vi
 - WCAG 2.2 contrast: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html
 - EBU R 128: https://tech.ebu.ch/docs/r/r128.pdf
 
+## 7. Lessons from real rounds
+- **Check that the report is newer than the film.** An audit started before the encode finished can write a report full of "No such file". Discard it, say so in the round log and run everything again.
+- **Preflight first.** Text, citations, contrast, captions and package can be checked on frames drawn from the builder, before a long render. Only motion, brightness, sound and the file itself need the finished film.
+- **Render one part per shot** and keep the parts, so a fix redraws only its own shots and an interruption loses nothing.
+- **A clean clip does not prove a clean film.** A 28 s clip passed with zero findings; the full film then had 18.
+- **Before trusting or changing a detector, print its raw signal around the finding.** Decide whether the film or the check is wrong. Add a self-test for every correction.
+- **A message card or panel must arrive with its words.** An empty box waiting for the voice reads as a mistake.
+- **Look for scan borders** at the edges of archive photos, and check each on-screen figure against the paragraph cited beside it.
+- **A bar or plate must be fully open before its text appears.** If both start on the same cue, the text hangs past the edge for a moment. Start the bar about 0.2 s earlier, in the shared function, and look at arrivals at 12 frames a second.
+- **Count photo uses across the whole film, from the shot list.** Limit: 3 shots per photo, and pictures a viewer takes for the same one count together. Looking scene by scene misses this. An exception needs a written reason.
+- **Check that each picture shows what the words name.** "Car loans" over an office tower is a finding.
+- **A clean script is not a clean round.** Rounds 3 and 4 had zero scripted findings and still had things to fix by eye.
+- **Check pictures before the slow encode.** Join the finished parts without re-encoding and run the motion check on that copy.
+
 ## Claude Execution SOP
 - Read the project's guide, claim ledger, script and builder first. Confirm that the user asked for fixes, not only a report.
 - Keep the audit fast: one low-resolution decode for motion and darkness, independent checks in parallel. Never drop a check to save time.
